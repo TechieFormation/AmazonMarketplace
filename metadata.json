@@ -1,0 +1,6 @@
+{
+  "name": "Amazon Marketplace",
+  "description": "Full-stack multi-vendor marketplace with shopping cart, real-time order tracking, AI recommendations, seller & admin dashboards, and PostgreSQL backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
